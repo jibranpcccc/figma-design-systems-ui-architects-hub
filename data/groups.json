@@ -1,5 +1,23 @@
 [
   {
+    "id": "figma-design-system-leaders-ui-architects-hub-discord-17",
+    "title": "Design Buddies Global Discord",
+    "platform": "Discord",
+    "category": "Design Community",
+    "memberCount": "64,000+ members",
+    "description": "Inclusive global design community hosting workshops, portfolio reviews, and design system events.",
+    "joinUrl": "https://discord.gg/designbuddies",
+    "tags": [
+      "design",
+      "portfolio",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "figma-design-system-leaders-ui-architects-hub-discord-16",
     "title": "Figma Community Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -300,23 +318,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-11-18"
-  },
-  {
-    "id": "figma-design-system-leaders-ui-architects-hub-discord-17",
-    "title": "Design Buddies Global Discord",
-    "platform": "Discord",
-    "category": "Design Community",
-    "memberCount": "64,000+ members",
-    "description": "Inclusive global design community hosting workshops, portfolio reviews, and design system events.",
-    "joinUrl": "https://discord.gg/designbuddies",
-    "tags": [
-      "design",
-      "portfolio",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "figma-design-system-leaders-ui-architects-hub-discord-18",
