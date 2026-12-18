@@ -1,5 +1,23 @@
 [
   {
+    "id": "figma-design-system-leaders-ui-architects-hub-discord-18",
+    "title": "UI/UX Designers Discord",
+    "platform": "Discord",
+    "category": "Interface Design",
+    "memberCount": "52,000+ members",
+    "description": "Critique channels, prototyping tips in ProtoPie and Figma, and accessibility discussions.",
+    "joinUrl": "https://discord.gg/uiux",
+    "tags": [
+      "uiux",
+      "prototyping",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "figma-design-system-leaders-ui-architects-hub-discord-17",
     "title": "Design Buddies Global Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -318,23 +336,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-11-18"
-  },
-  {
-    "id": "figma-design-system-leaders-ui-architects-hub-discord-18",
-    "title": "UI/UX Designers Discord",
-    "platform": "Discord",
-    "category": "Interface Design",
-    "memberCount": "52,000+ members",
-    "description": "Critique channels, prototyping tips in ProtoPie and Figma, and accessibility discussions.",
-    "joinUrl": "https://discord.gg/uiux",
-    "tags": [
-      "uiux",
-      "prototyping",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "figma-design-system-leaders-ui-architects-hub-discord-19",
