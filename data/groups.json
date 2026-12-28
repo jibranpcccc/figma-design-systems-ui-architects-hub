@@ -1,5 +1,23 @@
 [
   {
+    "id": "figma-design-system-leaders-ui-architects-hub-discord-22",
+    "title": "Product Designers Club Discord",
+    "platform": "Discord",
+    "category": "Product UX",
+    "memberCount": "35,000+ members",
+    "description": "Enterprise product design discussions, user flow diagrams, and complex dashboard architectures.",
+    "joinUrl": "https://discord.gg/productdesign",
+    "tags": [
+      "product-design",
+      "enterprise",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "figma-design-system-leaders-ui-architects-hub-discord-21",
     "title": "Graphic Designers Lounge Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -390,23 +408,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-11-18"
-  },
-  {
-    "id": "figma-design-system-leaders-ui-architects-hub-discord-22",
-    "title": "Product Designers Club Discord",
-    "platform": "Discord",
-    "category": "Product UX",
-    "memberCount": "35,000+ members",
-    "description": "Enterprise product design discussions, user flow diagrams, and complex dashboard architectures.",
-    "joinUrl": "https://discord.gg/productdesign",
-    "tags": [
-      "product-design",
-      "enterprise",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "figma-design-system-leaders-ui-architects-hub-telegram-23",
