@@ -1,5 +1,23 @@
 [
   {
+    "id": "figma-design-system-leaders-ui-architects-hub-telegram-23",
+    "title": "UI/UX Designers Telegram",
+    "platform": "Telegram",
+    "category": "Design Inspiration",
+    "memberCount": "58,000+ members",
+    "description": "Daily UI animation reels, component breakdown case studies, and design system updates.",
+    "joinUrl": "https://t.me/uiux",
+    "tags": [
+      "uiux",
+      "inspiration",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "figma-design-system-leaders-ui-architects-hub-discord-22",
     "title": "Product Designers Club Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -408,23 +426,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-11-18"
-  },
-  {
-    "id": "figma-design-system-leaders-ui-architects-hub-telegram-23",
-    "title": "UI/UX Designers Telegram",
-    "platform": "Telegram",
-    "category": "Design Inspiration",
-    "memberCount": "58,000+ members",
-    "description": "Daily UI animation reels, component breakdown case studies, and design system updates.",
-    "joinUrl": "https://t.me/uiux",
-    "tags": [
-      "uiux",
-      "inspiration",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "figma-design-system-leaders-ui-architects-hub-telegram-24",
