@@ -1,5 +1,23 @@
 [
   {
+    "id": "figma-design-system-leaders-ui-architects-hub-telegram-25",
+    "title": "Web Design Trends Telegram",
+    "platform": "Telegram",
+    "category": "Web Design News",
+    "memberCount": "36,000+ members",
+    "description": "Curated modern websites, award-winning CSS interactions, and visual layout breakdowns.",
+    "joinUrl": "https://t.me/webdesign",
+    "tags": [
+      "webdesign",
+      "trends",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "figma-design-system-leaders-ui-architects-hub-telegram-24",
     "title": "Figma Power Users Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -444,23 +462,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-11-18"
-  },
-  {
-    "id": "figma-design-system-leaders-ui-architects-hub-telegram-25",
-    "title": "Web Design Trends Telegram",
-    "platform": "Telegram",
-    "category": "Web Design News",
-    "memberCount": "36,000+ members",
-    "description": "Curated modern websites, award-winning CSS interactions, and visual layout breakdowns.",
-    "joinUrl": "https://t.me/webdesign",
-    "tags": [
-      "webdesign",
-      "trends",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "figma-design-system-leaders-ui-architects-hub-telegram-26",
